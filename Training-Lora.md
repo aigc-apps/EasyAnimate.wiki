@@ -3,7 +3,7 @@
 我们提供了一个可供EasyAnimate V2进行Lora训练的图文数据集。
 
 这是一个人像的Minimalism极简风数据集，共包含约20张图片，其中demo如下所示：
-![请添加图片描述](https://img-blog.csdnimg.cn/direct/0a80e896a868481e9c1ee9a476d650a4.png =300x)
+![请添加图片描述](https://img-blog.csdnimg.cn/direct/0a80e896a868481e9c1ee9a476d650a4.png)
 数据集中已经提供了标注信息。我们可以将其放置在datasets目录下，如下图所示。![在这里插入图片描述](https://img-blog.csdnimg.cn/direct/2c63b899cafd4ad39743d3a3dc301b10.png)
 在这里我们即可使用**相对路径也可以使用绝对路径**，为了不同机器的使用方便，这里我使用了相对路径。
 
