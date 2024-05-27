@@ -2,7 +2,7 @@
 ## 数据集准备
 我们提供了一个可供EasyAnimate V2进行Lora训练的图文数据集。
 
-这是一个人像的Minimalism极简风数据集，共包含约20张图片，其中demo如下所示：
+这是一个人像的[Minimalism](https://pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com/easyanimate/asset/v2/Minimalism.zip)极简风数据集，共包含约20张图片，其中demo如下所示：
 
 ![请添加图片描述](https://img-blog.csdnimg.cn/direct/0a80e896a868481e9c1ee9a476d650a4.png)
 
