@@ -105,11 +105,11 @@ accelerate launch --use_deepspeed --deepspeed_config_file config/zero_stage2_con
 ## 训练结果预测
 我们首先将训练好的Lora移动到指定的文件夹。
 
-![](https://img-blog.csdnimg.cn/direct/98449c274de74bf29b287b907129f0a9.png)
+![image](https://github.com/user-attachments/assets/ea81b640-9713-4faa-a267-edbbf0104033)
 
 然后python app.py启动webui，在页面上进行选择。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/direct/af1c5e85f35c47ce98cd294d84ab282a.png)
+![image](https://github.com/user-attachments/assets/32bb42e4-e09a-44df-be91-fa8a35589318)
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/direct/3352b0c14f45459fb35156fb32ebd51d.png)
 
