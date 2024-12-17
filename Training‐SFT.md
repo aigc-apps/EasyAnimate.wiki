@@ -46,7 +46,7 @@ SFT训练需要使用到scripts/train.sh文件，我们首先更新其中的MODE
 
 ![image](https://github.com/user-attachments/assets/0003fd04-5f49-478c-b7f8-fc08bfaee1fb)
 
-24G显卡SFT训练sh具体如下，由于调整参数较少，效果不明显：
+24G显卡SFT训练sh具体如下，由于调整参数较少，效果不明显，此时建议训练Lora：
 ```sh
 export MODEL_NAME="models/Diffusion_Transformer/EasyAnimateV5-7b-zh-InP"
 export DATASET_NAME=""
