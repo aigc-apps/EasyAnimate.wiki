@@ -46,7 +46,7 @@ SFT训练需要使用到scripts/train.sh文件，我们首先更新其中的MODE
 
 ![image](https://github.com/user-attachments/assets/0003fd04-5f49-478c-b7f8-fc08bfaee1fb)
 
-24G显卡SFT训练sh具体为：
+24G显卡SFT训练sh具体如下，由于调整参数较少，效果不明显：
 ```sh
 export MODEL_NAME="models/Diffusion_Transformer/EasyAnimateV5-7b-zh-InP"
 export DATASET_NAME=""
@@ -94,7 +94,7 @@ accelerate launch --use_deepspeed --deepspeed_config_file config/zero_stage2_con
   --trainable_modules "transformer_blocks.0."
 ```
 
-如果使用80G的A100与A800进行SFT则可以全量finetune 7b模型。可以使用如下的sh：
+如果使用双卡以上的80G的A100与A800进行SFT则可以全量finetune 7b模型，trainable_modules设置为"."，代表全部的参数。可以使用如下的sh：
 ```sh
 export MODEL_NAME="models/Diffusion_Transformer/EasyAnimateV5-7b-zh-InP"
 export DATASET_NAME=""
@@ -153,14 +153,12 @@ accelerate launch --use_deepspeed --deepspeed_config_file config/zero_stage2_con
 ## 训练结果预测
 我们首先将训练好的权重移动到指定的文件夹。
 
-![](https://img-blog.csdnimg.cn/direct/98449c274de74bf29b287b907129f0a9.png)
+![image](https://github.com/user-attachments/assets/ab4af913-77f4-41f2-8b04-c1bc73ac95df)
 
 然后python app.py启动webui，在页面上进行选择。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/direct/af1c5e85f35c47ce98cd294d84ab282a.png)
+![image](https://github.com/user-attachments/assets/361f0ae5-faeb-49b1-ac4d-ca81f9c91fad)
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/direct/3352b0c14f45459fb35156fb32ebd51d.png)
 
 点击下方的生成即可获得结果。
-
-[生成结果](https://pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com/easyanimate/asset/v2/001.mp4)
