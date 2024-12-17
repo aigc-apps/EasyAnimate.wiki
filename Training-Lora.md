@@ -1,4 +1,3 @@
-# EasyAnimate的Lora训练
 ## 数据集准备
 我们提供了一个可供EasyAnimate进行Lora训练的图文数据集。
 
